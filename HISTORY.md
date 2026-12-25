@@ -1,6 +1,6 @@
 # 포트폴리오 작업 기록
 
-포트폴리오 사이트의 전체 변경 이력은 [공개된 운영 저장소](https://github.com/kodms/eunplayers/commits/main/)에서 볼 수 있습니다. 이곳에는 사이트 코드와 주요 수정 과정을 정리했습니다.
+팀 프로젝트 원본이 담긴 운영 저장소는 비공개로 관리합니다. 이곳에는 포트폴리오 사이트 코드와 주요 수정 과정을 정리했습니다.
 
 [포트폴리오](https://eunplayers.netlify.app/) · [프로젝트별 담당 업무](README.md) · [사이트 코드](index.html) · [최근 문구 세 곳의 변경 전후](https://github.com/kodms/eunplayers-public/commit/51f0c3a62907c3c9b3c849b1d2b561689b449f8f)
 
